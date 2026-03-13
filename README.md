@@ -44,7 +44,7 @@ Passionate about building modern web applications and constantly learning new te
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=claroca07&layout=compact&theme=tokyonight&hide_border=true"/>
 
-![Snake animation](https://github.com/seu-usuário-aqui/seu-usuário-aqui/blob/output/github-contribution-grid-snake.svg)
+![Snake animation](https://github.com/claroca07/claroca07/blob/output/github-contribution-grid-snake.svg)
 
 </p>
 
