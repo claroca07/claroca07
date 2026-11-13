@@ -38,17 +38,6 @@ Passionate about building modern web applications and constantly learning new te
 
 ---
 
-### 📊 GitHub Stats
-
-<p align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=claroca07&layout=compact&theme=tokyonight&hide_border=true"/>
-
-
-</p>
-
----
-
 ### 📚 Currently Learning
 
 * ⚛️ React ecosystem
